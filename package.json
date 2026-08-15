@@ -1,0 +1,13 @@
+{
+  "name": "dsh-image-modlens-bridge",
+  "description": "For text-only model routes: intercept user-uploaded images at agent/pre-step, save them under <cwd>/.dsh_images, run modlens OCR/vision analysis, and replace the image block with the resulting text evidence so the request never carries an image.",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "license": "MIT"
+}
